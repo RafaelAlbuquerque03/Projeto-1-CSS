@@ -1,6 +1,5 @@
 <h1>:dog: We Care</h1>
 <br>
-<br>
 <h2>:clipboard: Projeto Feito nas aulas de CSS do <a href="https://www.devclub.com.br">DevClub</a></h2>
 <br>
 <h2>:computer: Tecnologias Utilizadas: </h2>
